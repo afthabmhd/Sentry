@@ -1,0 +1,15 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime data (created when the app runs)
+frontend/users.db
+frontend/.electron-data/
+*.pkl
+*.log
+
+# Personal notes kept out of the repo
+PROJECT_GUIDE.md
+PROJECT_SPEC.md
