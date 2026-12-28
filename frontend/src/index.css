@@ -10,6 +10,8 @@
   --accent-magenta: #ff00ff;
   --accent-indigo: #4b0082;
   --accent-purple: #8b5cf6;
+  --text-cyan: var(--accent-cyan);
+  --panel-border: var(--border-light);
   --accent: var(--accent-cyan);
   --surface: var(--bg-panel);
   --text-primary: var(--text-main);
@@ -61,6 +63,25 @@ body {
   box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
   color: var(--accent-cyan);
 }
+
+.cyber-btn {
+  background: rgba(0, 255, 255, 0.06);
+  color: var(--accent-cyan);
+  border: 1px solid rgba(0, 255, 255, 0.4);
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-family: var(--font-mono);
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cyber-btn:hover:not(:disabled) {
+  background: rgba(0, 255, 255, 0.12);
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+}
+
+.cyber-btn:disabled { cursor: default; }
 
 /* Specific glows */
 .glow-cyan { text-shadow: 0 0 5px var(--accent-cyan); }

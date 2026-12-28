@@ -346,15 +346,15 @@ const styles = {
         backgroundColor: 'rgba(12, 12, 16, 0.95)',
         border: '1px solid var(--panel-border)',
         borderRadius: '8px',
-        padding: '30px',
+        padding: '64px 30px 30px', // room for the session count and abort button
         display: 'flex',
         flexDirection: 'column',
         position: 'relative',
     },
     sessionCounter: {
         position: 'absolute',
-        top: '12px',
-        left: '16px',
+        top: '18px',
+        left: '30px',
         color: 'var(--text-dim)',
         fontSize: '0.76rem',
         letterSpacing: '0.4px'
