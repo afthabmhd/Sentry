@@ -152,6 +152,15 @@ When `main.py` runs without the desktop app, raw input goes to `Documents/input 
 </details>
 
 <details>
+<summary><b>Known bugs and improvements</b></summary>
+<br>
+
+- **Bug: the Cognitive Probe System does not work.** The first probe causes an error in `frontend/main.js`, because `_deliver()` assigns a new value to a constant (`win`). Leave the setting off, as it is by default.
+- **To improve:** fix the probes, so the four adaptation signals (`ARM`, `MRC`, `HRR` and `SOR`) can be measured.
+
+</details>
+
+<details>
 <summary><b>How the code is organised</b></summary>
 <br>
 
